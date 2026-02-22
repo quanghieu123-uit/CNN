@@ -1,0 +1,695 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/Do_an_1_HT/Dilithium_Hardware_Implementation/HDL_CODE
+vargmax
+!s110 1771734733
+!i10b 1
+!s100 >WEANgfGkXZXkgk1;O32P0
+I5?@;C93ZFA0UW]`c25hJ?2
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/CE433_SoC
+w1771734728
+8D:\CE433_SoC\argmax.v
+FD:\CE433_SoC\argmax.v
+L0 1
+Z2 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1771734733.000000
+!s107 D:\CE433_SoC\argmax.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\argmax.v|
+!i113 1
+Z3 o-work work
+Z4 tCvgOpt 0
+vcnn_top
+!s110 1771749651
+!i10b 1
+!s100 EDA9P`mVlOzG1^2E_z5=52
+I@eUkY8N_eY[CXY;G77KiP0
+R0
+R1
+w1771749646
+8D:\CE433_SoC\cnn_top.v
+FD:\CE433_SoC\cnn_top.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1771749651.000000
+!s107 D:\CE433_SoC\cnn_top.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\cnn_top.v|
+!i113 1
+R3
+R4
+vconv3x3
+!s110 1770654035
+!i10b 1
+!s100 a[W2F^hGb3WT<5i7=cQ:z0
+I5AdPQ?o1@20;ClS23i<QG0
+R0
+R1
+w1770654027
+8D:\CE433_SoC\conv3x3.v
+FD:\CE433_SoC\conv3x3.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1770654034.000000
+!s107 D:\CE433_SoC\conv3x3.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\conv3x3.v|
+!i113 1
+R3
+R4
+vconv_layer_3x3
+!s110 1771749587
+!i10b 1
+!s100 ^4@CIR7dn6VPWQMMc[:KB2
+IhQP_eidPoeCM1ARzdgRT`2
+R0
+R1
+w1771749580
+8D:\CE433_SoC\conv_layer_3x3.v
+FD:\CE433_SoC\conv_layer_3x3.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1771749587.000000
+!s107 D:\CE433_SoC\conv_layer_3x3.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\conv_layer_3x3.v|
+!i113 1
+R3
+R4
+vconv_unit
+!s110 1771738303
+!i10b 1
+!s100 m1<CX]BY=6`AEKEmA5i;23
+IZlC=D<I7R5<_JVogMCG[:2
+R0
+R1
+w1771738298
+8D:\CE433_SoC\conv_unit.v
+FD:\CE433_SoC\conv_unit.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1771738303.000000
+!s107 D:\CE433_SoC\conv_unit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\conv_unit.v|
+!i113 1
+R3
+R4
+vDE1_SoC_Computer
+Z5 !s110 1770625412
+!i10b 1
+!s100 Dj<nd2[Ok]@bMe8Z[bUWj2
+I:;nL0Ro<o]D^dJ4jzYIQa0
+R0
+R1
+w1769420026
+8DE1_SoC_Computer.v
+FDE1_SoC_Computer.v
+L0 3
+R2
+r1
+!s85 0
+31
+Z6 !s108 1770625412.000000
+Z7 !s107 top_tb.v|tb_sram.v|signed_mult .v|maxpool_2x2.v|max_pooling.v|matrix_fc.v|mac_q7.v|fc_layer.v|element_process.v|conv_unit.v|conv3x3.v|cnn_top.v|argmax.v|ReLU.v|HexDigit.v|DE1_SoC_Computer.v|
+Z8 !s90 -reportprogress|300|DE1_SoC_Computer.v|HexDigit.v|ReLU.v|argmax.v|cnn_top.v|conv3x3.v|conv_unit.v|element_process.v|fc_layer.v|mac_q7.v|matrix_fc.v|max_pooling.v|maxpool_2x2.v|signed_mult .v|tb_sram.v|top_tb.v|
+!i113 1
+R4
+n@d@e1_@so@c_@computer
+velement_process
+!s110 1770633866
+!i10b 1
+!s100 LTE?=Sa8hVDRfFidDmEzI1
+ICJXK0o37S>K^OUEKF47hV2
+R0
+R1
+w1769418682
+8element_process.v
+Felement_process.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1770633866.000000
+!s107 tb_conv_unit.v|signed_mult.v|element_process.v|conv_unit.v|
+!s90 -reportprogress|300|conv_unit.v|element_process.v|signed_mult.v|tb_conv_unit.v|
+!i113 1
+R4
+vfc_layer
+R5
+!i10b 1
+!s100 GA]0h_B>RCY]:FRk3?gSm0
+INAV1P7d36Y=2:_UFh:DND1
+R0
+R1
+w1770625227
+8fc_layer.v
+Ffc_layer.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vfc_layer_parallel
+!s110 1771750129
+!i10b 1
+!s100 ZXGS;FiJUQN>E=>[5;:HB0
+I[iYTJ5d8YfjUc20GB=j2d2
+R0
+R1
+w1771750124
+8D:\CE433_SoC\fc_layer_parallel.v
+FD:\CE433_SoC\fc_layer_parallel.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1771750129.000000
+!s107 D:\CE433_SoC\fc_layer_parallel.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\fc_layer_parallel.v|
+!i113 1
+R3
+R4
+vHexDigit
+R5
+!i10b 1
+!s100 73m?KCnBLJoa@A@B5Y4oh1
+InHUo4Zg6ES;LZFn6m1LYV1
+R0
+R1
+w1769418462
+8HexDigit.v
+FHexDigit.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+n@hex@digit
+vmac_q7
+R5
+!i10b 1
+!s100 dQnIb6c^[dIYd731=:WFD2
+IIBh=B<ZL`EZ;kRz^1aCcP0
+R0
+R1
+w1770625116
+8mac_q7.v
+Fmac_q7.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vmatrix_fc
+R5
+!i10b 1
+!s100 `F^0YQ_^6f3QifP]^TcoR2
+IdD>nUF^AG6b[@PAKdY^zf0
+R0
+R1
+Z9 w1769418854
+Z10 8matrix_fc.v
+Z11 Fmatrix_fc.v
+L0 2
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vmax_pooling
+R5
+!i10b 1
+!s100 _iF=We?mokI]YJoOB:H`83
+IABSS9jFBfjlHDzCzIT6T>2
+R0
+R1
+w1769419266
+8max_pooling.v
+Fmax_pooling.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vmaxpool2x2
+R5
+!i10b 1
+!s100 XNfQ]AgURg<R[UF5?mLND0
+IU3f:Io0JagLiDhDZMD0bH1
+R0
+R1
+w1770625199
+8maxpool_2x2.v
+Fmaxpool_2x2.v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vmaxpool_2x2
+!s110 1770823475
+!i10b 1
+!s100 Z3_B9=[HSjdMK5hCzi38^1
+I2RYTDDoAld<zQBYO_eTQ11
+R0
+R1
+w1770823471
+8D:\CE433_SoC\maxpool_2x2.v
+FD:\CE433_SoC\maxpool_2x2.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1770823475.000000
+!s107 D:\CE433_SoC\maxpool_2x2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\maxpool_2x2.v|
+!i113 1
+R3
+R4
+vrelu
+!s110 1770820005
+!i10b 1
+!s100 `dQ<4OETbI?TTmL]ag<`N2
+Iofa=PAB[58>[9];7Q8Z>^0
+R0
+R1
+w1770819998
+8D:\CE433_SoC\ReLU.v
+FD:\CE433_SoC\ReLU.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1770820005.000000
+!s107 D:\CE433_SoC\ReLU.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\ReLU.v|
+!i113 1
+R3
+R4
+vsigned_mult
+R5
+!i10b 1
+!s100 51ZRnh_:5B=V3TPCo9GQi0
+IVZadiESHaf3zoT@12YkjP0
+R0
+R1
+w1769418596
+8signed_mult .v
+Fsigned_mult .v
+L0 1
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vsigned_mult_cnm
+R5
+!i10b 1
+!s100 DeD3OGG6n?jM9b3mF6U181
+I9<]7N6INoKHoDKXM;Gb>h3
+R0
+R1
+R9
+R10
+R11
+L0 93
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vSRAM_IMAGE
+!s110 1770628607
+!i10b 1
+!s100 6N?83YPOHkd=ONe5A0>jn1
+IM^ikoz`7WajT6X8WL3VBZ3
+R0
+R1
+w1770628605
+8D:\CE433_SoC\SRAM.v
+FD:\CE433_SoC\SRAM.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1770628607.000000
+!s107 D:\CE433_SoC\SRAM.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\SRAM.v|
+!i113 1
+R3
+R4
+n@s@r@a@m_@i@m@a@g@e
+vtb_argmax
+!s110 1770827507
+!i10b 1
+!s100 =O897hK5>?TXoL3^7z:hg1
+IVfkVjfHR8Y;[XoAjBTcGe2
+R0
+R1
+w1770827482
+8D:\CE433_SoC\tb_argmax.v
+FD:\CE433_SoC\tb_argmax.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770827507.000000
+!s107 D:\CE433_SoC\tb_argmax.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_argmax.v|
+!i113 1
+R3
+R4
+vtb_cnn_top
+!s110 1771750571
+!i10b 1
+!s100 G8d8f@0[cM2hg6L^4T=ca3
+IUg[nI3hczJIEC8<NGYJ5P2
+R0
+R1
+w1771750260
+8D:\CE433_SoC\tb_cnn_top.v
+FD:\CE433_SoC\tb_cnn_top.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1771750571.000000
+!s107 D:\CE433_SoC\tb_cnn_top.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_cnn_top.v|
+!i113 1
+R3
+R4
+vtb_conv3x3
+!s110 1770647802
+!i10b 1
+!s100 8fTW]S`6Y5T`]X69c:[mh1
+IdWSn`zddQFFWz`Q[A:Z100
+R0
+R1
+w1770647800
+8D:\CE433_SoC\tb_conv3x3.v
+FD:\CE433_SoC\tb_conv3x3.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770647802.000000
+!s107 D:\CE433_SoC\tb_conv3x3.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_conv3x3.v|
+!i113 1
+R3
+R4
+vtb_conv_layer_3x3
+!s110 1770818453
+!i10b 1
+!s100 7=5T:YYljY5U;YRU07Leb3
+I=_amadXg:bAEe>AOMF03D3
+R0
+R1
+w1770818446
+8D:\CE433_SoC\tb_conv_layer_3x3.v
+FD:\CE433_SoC\tb_conv_layer_3x3.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770818453.000000
+!s107 D:\CE433_SoC\tb_conv_layer_3x3.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_conv_layer_3x3.v|
+!i113 1
+R3
+R4
+vtb_conv_unit
+!s110 1770650396
+!i10b 1
+!s100 DOeI2P>CdR`V:FRYD2nKD2
+I2EE@1zK3MV1O?S0BC_D;D0
+R0
+R1
+w1770650392
+8D:\CE433_SoC\tb_conv_unit.v
+FD:\CE433_SoC\tb_conv_unit.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770650396.000000
+!s107 D:\CE433_SoC\tb_conv_unit.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_conv_unit.v|
+!i113 1
+R3
+R4
+vtb_fc
+!s110 1771170625
+!i10b 1
+!s100 ZooNm[>4>CTAk7I93L7cn1
+ImJQNW_<U1CCnaf0M@:63]2
+R0
+R1
+w1771170617
+Z12 8D:\CE433_SoC\tb_fc_layer_parallel.v
+Z13 FD:\CE433_SoC\tb_fc_layer_parallel.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1771170625.000000
+Z14 !s107 D:\CE433_SoC\tb_fc_layer_parallel.v|
+Z15 !s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_fc_layer_parallel.v|
+!i113 1
+R3
+R4
+vtb_fc_layer_parallel
+!s110 1771251926
+!i10b 1
+!s100 L]d`HL?ZBdn]Y;>i8S0LW0
+IOMh>o7Gb]W:ijFnC<m3>^2
+R0
+R1
+w1771228744
+R12
+R13
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1771251926.000000
+R14
+R15
+!i113 1
+R3
+R4
+vtb_mac
+!s110 1770625536
+!i10b 1
+!s100 73BDobg3NA4^11kV1z>I42
+I9]i9Mj@F@P_X]5b97@KeO2
+R0
+R1
+w1770625531
+8D:\CE433_SoC\tb_mac.v
+FD:\CE433_SoC\tb_mac.v
+L0 1
+R2
+r1
+!s85 0
+31
+!s108 1770625536.000000
+!s107 D:\CE433_SoC\tb_mac.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_mac.v|
+!i113 1
+R3
+R4
+vtb_maxpool_2x2
+!s110 1770822131
+!i10b 1
+!s100 z4I40@=[kWh8L[9L[C5UZ2
+IKaAzcdeU3jLJQC>5=Q4gA1
+R0
+R1
+w1770822126
+8D:\CE433_SoC\tb_maxpool_2x2.v
+FD:\CE433_SoC\tb_maxpool_2x2.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770822131.000000
+!s107 D:\CE433_SoC\tb_maxpool_2x2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_maxpool_2x2.v|
+!i113 1
+R3
+R4
+vtb_relu
+!s110 1771067170
+!i10b 1
+!s100 @H>TkYZ[@[95UZJ<3iehc3
+IE]L@@lkU0=Y<h6dRe?O;T0
+R0
+R1
+w1771067167
+8D:\CE433_SoC\tb_relu.v
+FD:\CE433_SoC\tb_relu.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1771067170.000000
+!s107 D:\CE433_SoC\tb_relu.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_relu.v|
+!i113 1
+R3
+R4
+vtb_sram
+R5
+!i10b 1
+!s100 PZFaRKjj2hz:LabBc1cmo0
+IInhobDn_b@`fD7CNDn_I82
+R0
+R1
+w1770480475
+8tb_sram.v
+Ftb_sram.v
+L0 3
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4
+vtb_SRAM2
+!s110 1770628834
+!i10b 1
+!s100 E<R72c1mka;31kEHTR9C52
+Ii`Q0<7P2R6h<4KR_g0Mfh3
+R0
+R1
+w1770628829
+8D:\CE433_SoC\tb_SRAM2.v
+FD:\CE433_SoC\tb_SRAM2.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770628834.000000
+!s107 D:\CE433_SoC\tb_SRAM2.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_SRAM2.v|
+!i113 1
+R3
+R4
+ntb_@s@r@a@m2
+vtb_top
+!s110 1770627359
+!i10b 1
+!s100 FDA1l`bbOI<QKIRCR>Kfa1
+I4WGz:FfkZF1f=VB;aGSC42
+R0
+R1
+w1770627354
+8D:\CE433_SoC\tb_top.v
+FD:\CE433_SoC\tb_top.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1770627359.000000
+!s107 D:\CE433_SoC\tb_top.v|
+!s90 -reportprogress|300|-work|work|-stats=none|D:\CE433_SoC\tb_top.v|
+!i113 1
+R3
+R4
+vtop_tb
+R5
+!i10b 1
+!s100 Che^8GMO^ezIa7J^dFD9V3
+I>PRB>i3M<V;0M:>>]3]CX2
+R0
+R1
+w1769420064
+8top_tb.v
+Ftop_tb.v
+L0 3
+R2
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R4

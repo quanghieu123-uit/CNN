@@ -1,0 +1,202 @@
+D:/CE433_SoC/tb_conv_unit.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_conv_unit.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_conv_unit
+
+Top level modules:
+	tb_conv_unit
+
+} {} {}} D:/CE433_SoC/tb_conv_layer_3x3.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_conv_layer_3x3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_conv_layer_3x3
+
+Top level modules:
+	tb_conv_layer_3x3
+
+} {} {}} D:/CE433_SoC/conv3x3.v {1 {vlog -work work -stats=none {D:\CE433_SoC\conv3x3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module conv3x3
+
+Top level modules:
+	conv3x3
+
+} {} {}} D:/CE433_SoC/conv_unit.v {1 {vlog -work work -stats=none {D:\CE433_SoC\conv_unit.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module conv_unit
+
+Top level modules:
+	conv_unit
+
+} {} {}} D:/CE433_SoC/tb_relu.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_relu.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_relu
+
+Top level modules:
+	tb_relu
+
+} {} {}} D:/CE433_SoC/tb_argmax.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_argmax.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_argmax
+
+Top level modules:
+	tb_argmax
+
+} {} {}} D:/CE433_SoC/fc_layer.v {1 {vlog -work work -stats=none {D:\CE433_SoC\fc_layer.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module fc_layer
+
+Top level modules:
+	fc_layer
+
+} {} {}} D:/CE433_SoC/tb_cnn_top.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_cnn_top.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_cnn_top
+
+Top level modules:
+	tb_cnn_top
+
+} {} {}} D:/CE433_SoC/tb_maxpool_2x2.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_maxpool_2x2.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_maxpool_2x2
+
+Top level modules:
+	tb_maxpool_2x2
+
+} {} {}} D:/CE433_SoC/mac_q7.v {1 {vlog -work work -stats=none {D:\CE433_SoC\mac_q7.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module mac_q7
+
+Top level modules:
+	mac_q7
+
+} {} {}} D:/CE433_SoC/cnn_top.v {1 {vlog -work work -stats=none {D:\CE433_SoC\cnn_top.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module cnn_top
+
+Top level modules:
+	cnn_top
+
+} {} {}} D:/CE433_SoC/maxpool_2x2.v {1 {vlog -work work -stats=none {D:\CE433_SoC\maxpool_2x2.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module maxpool_2x2
+
+Top level modules:
+	maxpool_2x2
+
+} {} {}} {D:/CE433_SoC/signed_mult .v} {1 {vlog -work work -stats=none {D:\CE433_SoC\signed_mult .v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module signed_mult
+
+Top level modules:
+	signed_mult
+
+} {} {}} D:/CE433_SoC/DE1_SoC_Computer.v {2 {vlog -work work -stats=none {D:\CE433_SoC\DE1_SoC_Computer.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module DE1_SoC_Computer
+** Warning: D:\CE433_SoC\DE1_SoC_Computer.v(366): (vlog-2697) MSB of part-select into 'hex3_hex0' is out of bounds.
+** Warning: D:\CE433_SoC\DE1_SoC_Computer.v(366): (vlog-2697) LSB of part-select into 'hex3_hex0' is out of bounds.
+** Warning: D:\CE433_SoC\DE1_SoC_Computer.v(367): (vlog-2697) MSB of part-select into 'hex3_hex0' is out of bounds.
+** Warning: D:\CE433_SoC\DE1_SoC_Computer.v(367): (vlog-2697) LSB of part-select into 'hex3_hex0' is out of bounds.
+
+Top level modules:
+	DE1_SoC_Computer
+
+} {} {}} D:/CE433_SoC/max_pooling.v {1 {vlog -work work -stats=none {D:\CE433_SoC\max_pooling.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module max_pooling
+
+Top level modules:
+	max_pooling
+
+} {} {}} D:/CE433_SoC/matrix_fc.v {1 {vlog -work work -stats=none {D:\CE433_SoC\matrix_fc.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module matrix_fc
+-- Compiling module signed_mult_cnm
+
+Top level modules:
+	matrix_fc
+
+} {} {}} D:/CE433_SoC/tb_fc_layer_parallel.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_fc_layer_parallel.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_fc_layer_parallel
+
+Top level modules:
+	tb_fc_layer_parallel
+
+} {} {}} D:/CE433_SoC/HexDigit.v {1 {vlog -work work -stats=none {D:\CE433_SoC\HexDigit.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module HexDigit
+
+Top level modules:
+	HexDigit
+
+} {} {}} D:/CE433_SoC/tb_mac.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_mac.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_mac
+
+Top level modules:
+	tb_mac
+
+} {} {}} D:/CE433_SoC/conv_layer_3x3.v {1 {vlog -work work -stats=none {D:\CE433_SoC\conv_layer_3x3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module conv_layer_3x3
+
+Top level modules:
+	conv_layer_3x3
+
+} {} {}} D:/CE433_SoC/tb_top.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_top.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_top
+
+Top level modules:
+	tb_top
+
+} {} {}} D:/CE433_SoC/tb_sram.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_sram.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_sram
+
+Top level modules:
+	tb_sram
+
+} {} {}} D:/CE433_SoC/top_tb.v {1 {vlog -work work -stats=none {D:\CE433_SoC\top_tb.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module top_tb
+
+Top level modules:
+	top_tb
+
+} {} {}} D:/CE433_SoC/element_process.v {1 {vlog -work work -stats=none {D:\CE433_SoC\element_process.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module element_process
+
+Top level modules:
+	element_process
+
+} {} {}} D:/CE433_SoC/ReLU.v {1 {vlog -work work -stats=none {D:\CE433_SoC\ReLU.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module relu
+
+Top level modules:
+	relu
+
+} {} {}} D:/CE433_SoC/argmax.v {1 {vlog -work work -stats=none {D:\CE433_SoC\argmax.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module argmax
+
+Top level modules:
+	argmax
+
+} {} {}} D:/CE433_SoC/tb_conv3x3.v {1 {vlog -work work -stats=none {D:\CE433_SoC\tb_conv3x3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_conv3x3
+
+Top level modules:
+	tb_conv3x3
+
+} {} {}} D:/CE433_SoC/fc_layer_parallel.v {1 {vlog -work work -stats=none {D:\CE433_SoC\fc_layer_parallel.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module fc_layer_parallel
+
+Top level modules:
+	fc_layer_parallel
+
+} {} {}}

@@ -1,0 +1,64 @@
+`timescale 1ns/1ps
+
+module tb_fc_layer_parallel;
+
+    reg clk;
+    reg rst;
+    reg start;
+
+    wire done;
+    wire signed [319:0] out_bus;
+
+    fc_layer_parallel uut (
+        .clk(clk),
+        .rst(rst),
+        .start(start),
+        .done(done),
+        .out_bus(out_bus)
+    );
+
+    // Clock 10ns
+    always #5 clk = ~clk;
+
+    integer file;
+
+    initial
+    begin
+        clk   = 0;
+        rst   = 1;
+        start = 0;
+
+        #20;
+        rst = 0;
+
+        #20;
+        start = 1;
+        #10;
+        start = 0;
+
+        // Đợi done
+        wait(done);
+
+        // 🔥 Đợi thêm 1 clock để đảm bảo ổn định
+        @(posedge clk);
+
+        file = $fopen("verilog_fc_out.txt", "w");
+
+        $fdisplay(file, "%0d", $signed(out_bus[31:0]));
+        $fdisplay(file, "%0d", $signed(out_bus[63:32]));
+        $fdisplay(file, "%0d", $signed(out_bus[95:64]));
+        $fdisplay(file, "%0d", $signed(out_bus[127:96]));
+        $fdisplay(file, "%0d", $signed(out_bus[159:128]));
+        $fdisplay(file, "%0d", $signed(out_bus[191:160]));
+        $fdisplay(file, "%0d", $signed(out_bus[223:192]));
+        $fdisplay(file, "%0d", $signed(out_bus[255:224]));
+        $fdisplay(file, "%0d", $signed(out_bus[287:256]));
+        $fdisplay(file, "%0d", $signed(out_bus[319:288]));
+
+        $fclose(file);
+
+        $display("Output written to verilog_fc_out.txt");
+        $finish;
+    end
+
+endmodule
